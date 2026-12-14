@@ -19,9 +19,29 @@
       content="default-src 'self'; object-src 'none'; base-uri 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://storage.bunnycdn.com https://uk.storage.bunnycdn.com https://ny.storage.bunnycdn.com https://la.storage.bunnycdn.com https://sg.storage.bunnycdn.com https://se.storage.bunnycdn.com https://br.storage.bunnycdn.com https://jh.storage.bunnycdn.com https://syd.storage.bunnycdn.com"
     />
     <title>Bastião RPG</title>
-    <link href="/_app/immutable/bundle.BIJXE4Ph.js" rel="modulepreload">
+    <link href="/_app/immutable/entry/start.BxW0LRoy.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CEYBGZ2Q.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DwkR3mA-.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/VU0BaCL8.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Gtomyel6.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.HE2kLAaA.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BXCyUf6P.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/eA0Bcb4b.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B1BEyCTm.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CW8Lj5n_.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BGTmjnXR.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.Bb5TQASg.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BD39dEsE.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/ChALS8e0.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DVbm3574.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CIoWsP6J.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/6E2fRKA-.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Bdrbuvsz.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/1xeD3_yM.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Bxn9u2Cw.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BEYCXa41.js" rel="modulepreload">
 		
-		<link href="/_app/immutable/assets/bundle.w4cjep3h.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/0.NIDPGGki.css" rel="stylesheet">
   		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   		<link rel="shortcut icon" href="/favicon.ico" />
 	</head>
@@ -29,14 +49,17 @@
     <div style="display: contents">
 			<script>
 				{
-					__sveltekit_12cdp2x = {
+					__sveltekit_1ww1tfh = {
 						base: ""
 					};
 
 					const element = document.currentScript.parentElement;
 
-					import("/_app/immutable/bundle.BIJXE4Ph.js").then((app) => {
-						app.start(element)
+					Promise.all([
+						import("/_app/immutable/entry/start.BxW0LRoy.js"),
+						import("/_app/immutable/entry/app.HE2kLAaA.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
 					});
 				}
 			</script>
